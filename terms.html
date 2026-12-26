@@ -1,12 +1,18 @@
 
 <!DOCTYPE html>
-<html lang="uk">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Terms of Use for Quantrum Neon Ball by Quantrum Games.">
+  <meta name="theme-color" content="#0b1220">
   <title>Terms of Use — Quantrum Neon Ball</title>
+
   <style>
+    * {
+      box-sizing: border-box;
+    }
+
     body {
       margin: 0;
       padding: 30px 16px;
@@ -15,278 +21,455 @@
       font-family: Arial, sans-serif;
       line-height: 1.7;
     }
+
     main {
       max-width: 850px;
       margin: auto;
       padding: 30px;
       background: #121d30;
+      border: 1px solid #243650;
       border-radius: 14px;
     }
-    h1, h2 { color: #65caff; }
-    h1 { text-align: center; }
-    a { color: #65caff; }
+
+    h1 {
+      color: #65caff;
+      text-align: center;
+      font-size: 30px;
+    }
+
+    h2 {
+      color: #65caff;
+      margin-top: 30px;
+      font-size: 20px;
+    }
+
+    p {
+      margin: 12px 0;
+    }
+
+    a {
+      color: #65caff;
+    }
+
     .subtitle {
       text-align: center;
       color: #aab8ca;
     }
-    .language {
-      margin-top: 36px;
-      padding-top: 24px;
-      border-top: 1px solid #34445d;
+
+    .date {
+      color: #aab8ca;
+      font-size: 14px;
     }
+
+    .language-switch {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin: 5px 0 30px;
+    }
+
+    .language-switch button {
+      min-width: 85px;
+      padding: 10px 24px;
+      border: 1px solid #65caff;
+      border-radius: 8px;
+      background: transparent;
+      color: #65caff;
+      font-size: 15px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.2s, color 0.2s;
+    }
+
+    .language-switch button:hover {
+      background: #1d3855;
+    }
+
+    .language-switch button.active {
+      background: #65caff;
+      color: #0b1220;
+    }
+
     footer {
       margin-top: 35px;
+      padding-top: 20px;
+      border-top: 1px solid #34445d;
       text-align: center;
       color: #9baac0;
       font-size: 14px;
     }
+
+    [hidden] {
+      display: none !important;
+    }
+
     @media (max-width: 600px) {
-      main { padding: 20px; }
+      body {
+        padding: 15px 10px;
+      }
+
+      main {
+        padding: 20px 16px;
+      }
+
+      h1 {
+        font-size: 25px;
+      }
+
+      h2 {
+        font-size: 18px;
+      }
     }
   </style>
 </head>
+
 <body>
+
 <main>
-  <h1>Terms of Use</h1>
-  <p class="subtitle">Quantrum Neon Ball — Quantrum Games</p>
-  <p><strong>Effective date:</strong> December 26, 2026</p>
 
-  <h2>1. General Information</h2>
-  <p>
-    These Terms of Use govern your use of the mobile game
-    Quantrum Neon Ball, developed and published by Quantrum Games
-    ("we", "us", or "the Developer").
-    By downloading or using the game, you agree to these Terms.
-    If you do not agree, please do not use the game.
-  </p>
+  <div class="language-switch">
+    <button id="btn-en" class="active"
+      type="button" onclick="setLanguage('en')">
+      EN
+    </button>
 
-  <h2>2. Use of the Game</h2>
-  <p>
-    You may use the game for personal, non-commercial entertainment.
-    You agree not to modify, reverse engineer, distribute, or
-    exploit the game in ways that violate applicable law or
-    infringe the rights of the Developer or other parties.
-  </p>
-  <p>
-    You must not interfere with the game's operation, attempt to
-    gain unauthorized access to its systems, or use cheats,
-    exploits, or unauthorized tools to manipulate gameplay.
-  </p>
+    <button id="btn-uk"
+      type="button" onclick="setLanguage('uk')">
+      UK
+    </button>
+  </div>
 
-  <h2>3. Intellectual Property</h2>
-  <p>
-    The game, including its name, design, graphics, audio,
-    software, and other original content, is owned by or
-    licensed to Quantrum Games and is protected by applicable
-    intellectual property laws.
-  </p>
-  <p>
-    These Terms do not transfer ownership of the game or its
-    content to you.
-  </p>
+  <!-- ENGLISH VERSION -->
 
-  <h2>4. Advertising and Rewards</h2>
-  <p>
-    The game may display advertisements provided by third-party
-    advertising services.
-  </p>
-  <p>
-    Some advertisements may be optional rewarded video ads.
-    You may choose whether to watch them. After a qualifying
-    completed advertisement, the game may grant an in-game
-    reward as described in the game.
-  </p>
-  <p>
-    Advertisement availability may depend on your location,
-    device, network connection, and the advertising provider.
-    We cannot guarantee that an advertisement will always be
-    available.
-  </p>
-  <p>
-    The game does not offer direct in-app purchases at the
-    time these Terms take effect. This may change in a future
-    version, in which case the relevant information will be
-    provided before such features are introduced.
-  </p>
+  <section id="english" lang="en">
 
-  <h2>5. Game Progress and Data</h2>
-  <p>
-    Game progress may be stored locally on your device.
-    Uninstalling the game, clearing its data, changing devices,
-    or experiencing a device failure may result in loss of
-    locally stored progress.
-  </p>
-  <p>
-    The availability of game features may vary depending on
-    your device and software version.
-  </p>
+    <h1>Terms of Use</h1>
 
-  <h2>6. Updates and Availability</h2>
-  <p>
-    We may update, modify, suspend, or discontinue parts of
-    the game to improve its operation, security, or content.
-    We do not guarantee that every feature will remain
-    available indefinitely.
-  </p>
+    <p class="subtitle">
+      Quantrum Neon Ball — Quantrum Games
+    </p>
 
-  <h2>7. Disclaimer and Liability</h2>
-  <p>
-    The game is provided subject to applicable law.
-    We do not guarantee uninterrupted or error-free operation.
-  </p>
-  <p>
-    Nothing in these Terms excludes or limits any rights or
-    remedies that cannot lawfully be excluded or limited,
-    including mandatory consumer protection rights.
-  </p>
+    <p class="date">
+      <strong>Effective date:</strong> December 26, 2026
+    </p>
 
-  <h2>8. Changes to These Terms</h2>
-  <p>
-    We may update these Terms from time to time. The updated
-    version will be published on this page with a revised
-    effective date. Your continued use of the game after
-    an update constitutes acceptance where permitted by law.
-  </p>
+    <h2>1. General Information</h2>
 
-  <h2>9. Contact</h2>
-  <p>
-    If you have questions about these Terms, contact us:
-    <br>
-    <strong>Developer:</strong> Quantrum Games
-    <br>
-    <strong>Email:</strong>
-    <a href="mailto:quantrumgamesai@gmail.com">
-      quantrumgamesai@gmail.com
-    </a>
-  </p>
+    <p>
+      These Terms of Use govern your use of the mobile game
+      Quantrum Neon Ball, developed and published by
+      Quantrum Games ("we", "us", or "the Developer").
+    </p>
 
-  <div class="language">
+    <p>
+      By downloading or using the game, you agree to these
+      Terms. If you do not agree, please do not use the game.
+    </p>
+
+    <h2>2. Use of the Game</h2>
+
+    <p>
+      You may use the game for personal entertainment.
+      You agree not to modify, reverse engineer, distribute,
+      or exploit the game in ways that violate applicable
+      law or infringe the rights of the Developer or other parties.
+    </p>
+
+    <p>
+      You must not interfere with the game's operation,
+      attempt to gain unauthorized access to its systems,
+      or use cheats, exploits, or unauthorized tools to
+      manipulate gameplay.
+    </p>
+
+    <h2>3. Intellectual Property</h2>
+
+    <p>
+      The game, including its name, design, graphics,
+      audio, software, and other original content, is owned
+      by or licensed to Quantrum Games and is protected by
+      applicable intellectual property laws.
+    </p>
+
+    <p>
+      These Terms do not transfer ownership of the game
+      or its content to you.
+    </p>
+
+    <h2>4. Advertising and Rewards</h2>
+
+    <p>
+      The game may display advertisements provided by
+      third-party advertising services.
+    </p>
+
+    <p>
+      Some advertisements may be optional rewarded video ads.
+      You may choose whether to watch them. After a qualifying
+      completed advertisement, the game may grant an
+      in-game reward as described in the game.
+    </p>
+
+    <p>
+      Advertisement availability may depend on your location,
+      device, network connection, and the advertising provider.
+      We cannot guarantee that an advertisement will always
+      be available.
+    </p>
+
+    <p>
+      The game does not offer direct in-app purchases
+      as of the effective date of these Terms.
+    </p>
+
+    <h2>5. Game Progress and Data</h2>
+
+    <p>
+      Game progress may be stored locally on your device.
+      Uninstalling the game, clearing its data, changing
+      devices, or experiencing a device failure may result
+      in loss of locally stored progress.
+    </p>
+
+    <p>
+      The availability of game features may vary depending
+      on your device and software version.
+    </p>
+
+    <h2>6. Updates and Availability</h2>
+
+    <p>
+      We may update, modify, suspend, or discontinue parts
+      of the game to improve its operation, security, or content.
+      We do not guarantee that every feature will remain
+      available indefinitely.
+    </p>
+
+    <h2>7. Disclaimer and Liability</h2>
+
+    <p>
+      The game is provided subject to applicable law.
+      We do not guarantee uninterrupted or error-free operation.
+    </p>
+
+    <p>
+      Nothing in these Terms excludes or limits any rights
+      or remedies that cannot lawfully be excluded or limited,
+      including mandatory consumer protection rights.
+    </p>
+
+    <h2>8. Changes to These Terms</h2>
+
+    <p>
+      We may update these Terms from time to time.
+      The updated version will be published on this page
+      with a revised effective date.
+    </p>
+
+    <h2>9. Contact</h2>
+
+    <p>
+      If you have questions about these Terms, contact us:
+    </p>
+
+    <p>
+      <strong>Developer:</strong> Quantrum Games<br>
+      <strong>Email:</strong>
+      <a href="mailto:quantrumgamesai@gmail.com">
+        quantrumgamesai@gmail.com
+      </a>
+    </p>
+
+  </section>
+
+  <!-- UKRAINIAN VERSION -->
+
+  <section id="ukrainian" lang="uk" hidden>
+
     <h1>Умови використання</h1>
-    <p class="subtitle">Quantrum Neon Ball — Quantrum Games</p>
-    <p><strong>Дата набрання чинності:</strong> 26 грудня 2026 року</p>
+
+    <p class="subtitle">
+      Quantrum Neon Ball — Quantrum Games
+    </p>
+
+    <p class="date">
+      <strong>Дата набрання чинності:</strong>
+      26 грудня 2026 року
+    </p>
 
     <h2>1. Загальні положення</h2>
+
     <p>
-      Ці Умови використання регулюють використання мобільної
-      гри Quantrum Neon Ball, розробленої та опублікованої
-      Quantrum Games («ми», «нас» або «Розробник»).
+      Ці Умови використання регулюють використання
+      мобільної гри Quantrum Neon Ball, розробленої
+      та опублікованої Quantrum Games («ми», «нас»
+      або «Розробник»).
+    </p>
+
+    <p>
       Завантажуючи або використовуючи гру, ви погоджуєтеся
       з цими Умовами. Якщо ви не погоджуєтеся з ними,
       будь ласка, не використовуйте гру.
     </p>
 
     <h2>2. Використання гри</h2>
+
     <p>
-      Ви можете використовувати гру для особистих розважальних
-      цілей. Забороняється змінювати, декомпілювати,
-      розповсюджувати або використовувати гру у спосіб,
-      що порушує чинне законодавство чи права Розробника
-      або інших осіб.
+      Ви можете використовувати гру для особистих
+      розважальних цілей. Забороняється змінювати,
+      декомпілювати, розповсюджувати або використовувати
+      гру у спосіб, що порушує чинне законодавство
+      чи права Розробника або інших осіб.
     </p>
+
     <p>
       Забороняється втручатися в роботу гри, намагатися
-      отримати несанкціонований доступ до її систем або
-      використовувати чити, експлойти чи неавторизовані
-      інструменти для маніпулювання ігровим процесом.
+      отримати несанкціонований доступ до її систем
+      або використовувати чити, експлойти чи
+      неавторизовані інструменти для маніпулювання
+      ігровим процесом.
     </p>
 
     <h2>3. Інтелектуальна власність</h2>
+
     <p>
       Гра, включно з її назвою, дизайном, графікою,
-      аудіоматеріалами, програмним забезпеченням та іншим
-      оригінальним вмістом, належить Quantrum Games або
-      використовується на законних підставах.
-      Вона захищена відповідним законодавством
+      аудіоматеріалами, програмним забезпеченням
+      та іншим оригінальним вмістом, належить
+      Quantrum Games або використовується на законних
+      підставах і захищена відповідним законодавством
       про інтелектуальну власність.
     </p>
+
     <p>
-      Ці Умови не передають вам право власності на гру
-      або її вміст.
+      Ці Умови не передають вам право власності
+      на гру або її вміст.
     </p>
 
     <h2>4. Реклама та винагороди</h2>
+
     <p>
       У грі можуть відображатися рекламні оголошення,
       що надаються сторонніми рекламними сервісами.
     </p>
+
     <p>
       Деякі оголошення можуть бути необов'язковими
-      відеороликами з винагородою. Ви самостійно вирішуєте,
-      чи переглядати їх. Після успішного завершення
-      відповідного рекламного ролика гра може надати
-      внутрішньоігрову винагороду, описану в грі.
+      відеороликами з винагородою. Ви самостійно
+      вирішуєте, чи переглядати їх. Після успішного
+      завершення відповідного рекламного ролика гра
+      може надати внутрішньоігрову винагороду,
+      описану в грі.
     </p>
+
     <p>
       Доступність реклами може залежати від вашого
       місцезнаходження, пристрою, підключення до мережі
       та рекламного постачальника. Ми не гарантуємо,
       що реклама завжди буде доступною.
     </p>
+
     <p>
-      На дату набрання чинності цими Умовами гра не пропонує
-      прямих покупок у додатку. Це може змінитися в майбутніх
-      версіях, і в такому разі відповідна інформація буде
-      надана до запровадження таких функцій.
+      Станом на дату набрання чинності цими Умовами
+      гра не пропонує прямих покупок у додатку.
     </p>
 
     <h2>5. Ігровий прогрес і дані</h2>
+
     <p>
-      Ігровий прогрес може зберігатися локально на вашому
-      пристрої. Видалення гри, очищення її даних, зміна
-      пристрою або несправність пристрою можуть призвести
-      до втрати локально збереженого прогресу.
+      Ігровий прогрес може зберігатися локально
+      на вашому пристрої. Видалення гри, очищення
+      її даних, зміна пристрою або несправність
+      пристрою можуть призвести до втрати локально
+      збереженого прогресу.
     </p>
+
     <p>
-      Доступність функцій гри може залежати від вашого
-      пристрою та версії програмного забезпечення.
+      Доступність функцій гри може залежати
+      від вашого пристрою та версії програмного
+      забезпечення.
     </p>
 
     <h2>6. Оновлення та доступність</h2>
+
     <p>
-      Ми можемо оновлювати, змінювати, тимчасово обмежувати
-      або припиняти роботу окремих частин гри з метою
-      покращення її роботи, безпеки або вмісту.
-      Ми не гарантуємо безстрокову доступність кожної функції.
+      Ми можемо оновлювати, змінювати, тимчасово
+      обмежувати або припиняти роботу окремих частин
+      гри з метою покращення її роботи, безпеки
+      або вмісту. Ми не гарантуємо безстрокову
+      доступність кожної функції.
     </p>
 
     <h2>7. Відмова від гарантій та відповідальність</h2>
+
     <p>
       Гра надається відповідно до чинного законодавства.
-      Ми не гарантуємо її безперебійну роботу або відсутність
-      помилок.
+      Ми не гарантуємо її безперебійну роботу
+      або відсутність помилок.
     </p>
+
     <p>
-      Жодне положення цих Умов не виключає та не обмежує
-      права або засоби правового захисту, які не можуть
-      бути виключені чи обмежені законом, зокрема
-      обов'язкові права споживачів.
+      Жодне положення цих Умов не виключає
+      та не обмежує права або засоби правового
+      захисту, які не можуть бути виключені
+      чи обмежені законом, зокрема обов'язкові
+      права споживачів.
     </p>
 
     <h2>8. Зміни до цих Умов</h2>
+
     <p>
       Ми можемо час від часу оновлювати ці Умови.
-      Оновлена версія буде опублікована на цій сторінці
-      із зазначенням нової дати набрання чинності.
-      Продовження використання гри після оновлення
-      означає прийняття змін у випадках, дозволених законом.
+      Оновлена версія буде опублікована на цій
+      сторінці із зазначенням нової дати набрання
+      чинності.
     </p>
 
     <h2>9. Контакти</h2>
+
     <p>
-      Якщо у вас є запитання щодо цих Умов, зв'яжіться з нами:
-      <br>
-      <strong>Розробник:</strong> Quantrum Games
-      <br>
+      Якщо у вас є запитання щодо цих Умов,
+      зв'яжіться з нами:
+    </p>
+
+    <p>
+      <strong>Розробник:</strong> Quantrum Games<br>
       <strong>Електронна пошта:</strong>
       <a href="mailto:quantrumgamesai@gmail.com">
         quantrumgamesai@gmail.com
       </a>
     </p>
-  </div>
+
+  </section>
 
   <footer>
     © 2026 Quantrum Games. All rights reserved.
   </footer>
+
 </main>
+
+<script>
+  function setLanguage(language) {
+    const isEnglish = language === 'en';
+
+    document.getElementById('english').hidden = !isEnglish;
+    document.getElementById('ukrainian').hidden = isEnglish;
+
+    document.getElementById('btn-en')
+      .classList.toggle('active', isEnglish);
+
+    document.getElementById('btn-uk')
+      .classList.toggle('active', !isEnglish);
+
+    document.documentElement.lang = language;
+
+    document.title = isEnglish
+      ? 'Terms of Use — Quantrum Neon Ball'
+      : 'Умови використання — Quantrum Neon Ball';
+  }
+
+  setLanguage('en');
+</script>
+
 </body>
 </html>
